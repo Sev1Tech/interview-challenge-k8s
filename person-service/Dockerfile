@@ -5,7 +5,7 @@ WORKDIR /app
 COPY ./ /app/
 RUN gradle build -x test --no-daemon --console plain
 
-FROM openjdk:11.0-jdk
+FROM openjdk:17.0.2-jdk
 
 WORKDIR /app
 COPY --from=build /app/build/libs/person-service-0.0.1-SNAPSHOT.jar /app/app.jar
