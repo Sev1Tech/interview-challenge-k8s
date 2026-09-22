@@ -38,15 +38,15 @@ personService:
   database:
     host: postgres
     port: 5432
-    name: sev1_chlg
+    name: interview_chlg
     secretName: postgres-secret
 
 postgresql:
   enabled: true
   fullnameOverride: postgres
-  database: interview_challenge
+  database: interview_chlg
   auth:
-    username: postgres
-    password: postgres
-    database: interview_challenge
+    username: app_user
+    password: app-secure-password
+    database: interview_chlg
     postgresPassword: postgres

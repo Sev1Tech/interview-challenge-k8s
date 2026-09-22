@@ -24,25 +24,31 @@ Web Browser Client -->  webapp --> person-service --> postgres
 
 ## Service Details
 - `postgres` - Postgres database used by the `person-service`
-	- Base Docker hub image tag: `postgres:11`
+	- Base Docker hub image tag: `postgres:18`
 	- Exposed port: `5432`
 - `person-service` - A spring-boot/Java backend microservice that provides `persons` REST endpoints
-	- Base Docker hub image tags: `gradle:5.4-jdk11` and `openjdk:11.0-jdk` (Use multi-stage Dockerfiles)
+	- Base Docker hub image tags: `gradle:5.4-jdk11` and `openjdk:17.0.2-jdk` (Use multi-stage Dockerfiles)
 	- Exposed port: `8080`
 - `webapp` - React SPA frontend that consumes the `person-service` and `counter-service`
 	- Base Docker hub image tags: `node:12-alpine` and `nginx:1.14.2` (Use multi-stage Dockerfiles)
 	- Exposed port: `8000` and/or `80`
 
 ## Steps
-- build the docker images. Ensure they run
-- standup a Kubernetes cluster using `k3d`
-```
-k3d cluster create
-k3d cluster list
-```
-- update helm repos:
-```
-helm repo add helmforge https://repo.helmforge.dev
-helm repo update
-```
-- deploy the solution to Kubernetes using `helm`
+1. build the docker images for:
+	- webapp
+	- person-service
+2. standup a Kubernetes cluster using `k3d`
+	```
+	k3d cluster create
+	k3d cluster list
+	```
+3. Copy the custom build images into k3d cluster
+	```
+	k3d image import --help
+	```
+4. update helm repos:
+	```
+	helm repo add helmforge https://repo.helmforge.dev
+	helm repo update
+	```
+5. deploy the solution to Kubernetes using `helm` install or upgrade
