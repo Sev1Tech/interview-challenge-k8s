@@ -1,4 +1,4 @@
-# Sev1Tech DevOps Code Challenge
+# Entarian DevOps Code Challenge
 
 ## The Challenge
 

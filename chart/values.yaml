@@ -1,6 +1,6 @@
 webapp:
   name: "webapp"
-  image: sev1tech/webapp
+  image: entarian/webapp
   imageTag: latest
   env:
   port: 80
@@ -19,7 +19,7 @@ webapp:
 
 personService:
   name: "person-service"
-  image: sev1tech/person-service
+  image: entarian/person-service
   imageTag: latest
   env:
   port: 8080

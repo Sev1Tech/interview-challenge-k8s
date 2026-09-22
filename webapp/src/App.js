@@ -1,5 +1,5 @@
 import React, { Component } from 'react';
-import logo from './sev1tech-logo.png';
+import logo from './entarian-logo.svg';
 import './App.css';
 import axios from 'axios';
 
@@ -35,7 +35,7 @@ class App extends Component {
       <div className="App">
         <header className="App-header">
           <img src={logo} className="App-logo" alt="logo" />
-          <h1>Sev1Tech Code Challenge</h1>
+          <h1>Entarian Code Challenge</h1>
 
           <h3>Person Service Persons</h3>
           <ul>
