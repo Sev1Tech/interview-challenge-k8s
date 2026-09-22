@@ -38,5 +38,11 @@ Web Browser Client -->  webapp --> person-service --> postgres
 - standup a Kubernetes cluster using `k3d`
 ```
 k3d cluster create
+k3d cluster list
+```
+- update helm repos:
+```
+helm repo add helmforge https://repo.helmforge.dev
+helm repo update
 ```
 - deploy the solution to Kubernetes using `helm`

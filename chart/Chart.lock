@@ -1,6 +1,6 @@
 dependencies:
 - name: postgresql
-  repository: https://charts.bitnami.com/bitnami
-  version: 11.9.13
-digest: sha256:c16bf201546beaa66e177d27f5298b558f9922008b3ab1fc763a0990717c1424
-generated: "2023-09-28T15:04:56.774902-05:00"
+  repository: https://repo.helmforge.dev
+  version: 2.0.5
+digest: sha256:2744a02da66925d5d1c32e669d9d9793c42fa447bb9b832223dfd34a29a53c5e
+generated: "2026-09-22T11:17:06.373812-05:00"

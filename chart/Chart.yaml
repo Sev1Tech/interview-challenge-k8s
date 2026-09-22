@@ -24,5 +24,6 @@ appVersion: 1.0.0
 
 dependencies:
   - name: postgresql
-    repository: https://charts.bitnami.com/bitnami
-    version: 11.9.13
+    version: "2.0.5" # Use the desired HelmForge PostgreSQL chart version
+    repository: "https://repo.helmforge.dev"
+    condition: postgresql.enabled
