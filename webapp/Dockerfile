@@ -1,4 +1,4 @@
-FROM node:12-alpine as node
+FROM node:12-alpine AS node
 
 WORKDIR /app
 COPY package.json ./
